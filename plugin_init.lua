@@ -13,6 +13,19 @@ function isModuleAvailable(name)
   end
 end
 
+local function is_version_after_011()
+  local v = vim.version()
+  if v.major > 0 then
+    return true
+  elseif v.major == 0 and v.minor >= 11 then
+    return true
+  else
+    return false
+  end
+end
+
+local is_after_011 = is_version_after_011()
+
 if isModuleAvailable('text-transform') then    
 require("text-transform").setup({
   --- Prints information about internals of the plugin. Very verbose, only useful for debugging.
@@ -52,3 +65,8 @@ require("text-transform").setup({
   popup_type = 'telescope'
 })
 end --- text-transform
+
+
+
+if is_after_011 then
+end
