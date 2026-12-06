@@ -40,6 +40,7 @@ Plug 'luochen1990/rainbow'
 Plug 'bakpakin/fennel.vim'
 
 Plug 'Olical/conjure'
+Plug 'vim-scripts/paredit.vim'
 
 Plug 'https://github.com/funatsufumiya/cakelisp.vim'
 
@@ -54,6 +55,9 @@ Plug 'moevis/base64.nvim'
 Plug 'MisanthropicBit/decipher.nvim'
 
 call plug#end()
+
+" Conjureの右上のHUDをデフォルトで非表示
+let g:conjure#log#hud#enabled = v:false
 
 let g:seiya_auto_enable=1 " 初期状態で背景を透明化
 
