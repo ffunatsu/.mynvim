@@ -5,6 +5,8 @@ set nocompatible "vi互換モードを無効化
 set number "行番号を表示
 set backspace=indent,eol,start "バックスペースの挙動を通常にする
 
+let maplocalleader=","
+
 set expandtab "タブ入力を複数の空白入力に置き換える
 set tabstop=2 "画面上でタブ文字が占める幅
 set shiftwidth=2
