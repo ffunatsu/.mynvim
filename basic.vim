@@ -48,6 +48,12 @@ set helplang& helplang=ja,en
 autocmd FileType help nnoremap <buffer> q <C-w>c
 set guifont=Ricty\ Diminished\ Discord:h16
 
+" enable paredit on hylang
+au FileType hy call PareditInitBuffer()
+
+" hy で、REPL自動起動を無効化
+autocmd FileType hy let g:conjure#client#clojure#nrepl#connection#auto_repl#enabled = v:false
+
 " 最後に開いたポジションを保持
 augroup vimrcEx
   au BufRead * if line("'\"") > 0 && line("'\"") <= line("$") |

@@ -40,9 +40,12 @@ Plug 'luochen1990/rainbow'
 Plug 'bakpakin/fennel.vim'
 
 Plug 'Olical/conjure'
-Plug 'vim-scripts/paredit.vim'
+"Plug 'vim-scripts/paredit.vim'
+Plug 'https://github.com/ffunatsu/paredit.vim' " for Transpose-Sexp
 
-Plug 'https://github.com/funatsufumiya/cakelisp.vim'
+Plug 'hylang/vim-hy'
+
+Plug 'https://github.com/ffunatsu/cakelisp.vim'
 
 Plug 'chenasraf/text-transform.nvim', { 'tag': 'stable' } " snake_caseとCamelCaseの変換など
 Plug 'elkasztano/nushell-syntax-vim'
@@ -58,6 +61,13 @@ call plug#end()
 
 " Conjureの右上のHUDをデフォルトで非表示
 let g:conjure#log#hud#enabled = v:false
+
+" Conjureで、hy をnREPL 利用とする
+let g:conjure#filetype#hy = "conjure.client.clojure.nrepl"
+
+" Conjureの自動REPL起動を無効化
+"let g:conjure#client#clojure#nrepl#connection#auto_repl#enabled = v:false
+
 
 let g:seiya_auto_enable=1 " 初期状態で背景を透明化
 
