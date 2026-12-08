@@ -48,11 +48,23 @@ set helplang& helplang=ja,en
 autocmd FileType help nnoremap <buffer> q <C-w>c
 set guifont=Ricty\ Diminished\ Discord:h16
 
+" jankをClojure扱い
+"autocmd BufNewFile,BufRead *.jank setfiletype jank
+autocmd BufNewFile,BufRead *.jank setfiletype clojure
+
 " enable paredit on hylang
 au FileType hy call PareditInitBuffer()
 
+" enable paredit on jank
+"au FileType jank call PareditInitBuffer()
+autocmd BufNewFile,BufRead *.jank call PareditInitBuffer()
+
 " hy で、REPL自動起動を無効化
 autocmd FileType hy let g:conjure#client#clojure#nrepl#connection#auto_repl#enabled = v:false
+
+" jank で、REPL自動起動を無効化
+"autocmd FileType jank let g:conjure#client#clojure#nrepl#connection#auto_repl#enabled = v:false
+autocmd BufNewFile,BufRead *.jank let g:conjure#client#clojure#nrepl#connection#auto_repl#enabled = v:false
 
 " 最後に開いたポジションを保持
 augroup vimrcEx

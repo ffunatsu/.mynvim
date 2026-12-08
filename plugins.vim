@@ -65,6 +65,9 @@ let g:conjure#log#hud#enabled = v:false
 " Conjureで、hy をnREPL 利用とする
 let g:conjure#filetype#hy = "conjure.client.clojure.nrepl"
 
+" Conjureで、jank をnREPL 利用とする
+let g:conjure#filetype#jank = "conjure.client.clojure.nrepl"
+
 " Conjureの自動REPL起動を無効化
 "let g:conjure#client#clojure#nrepl#connection#auto_repl#enabled = v:false
 
